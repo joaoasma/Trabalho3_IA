@@ -1,0 +1,1 @@
+O objetivo é implementar, visualizar e avaliar um modelo de aprendizado supervisionado baseado em Árvore de Decisão (utilizando entropia como critério de divisão) para classificar a aceitabilidade de automóveis a partir de suas características técnicas e econômicas, utilizando o conjunto de dados *Car Evaluation* do repositório UCI.
